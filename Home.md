@@ -1,6 +1,6 @@
 # !Bienvenido a CodeRangersBO wiki!
-
-## Integrantes:
+![Logo Institucional](https://user-images.githubusercontent.com/49001431/99072377-48addb00-258a-11eb-8413-7ec1b9188d4b.png)
+###  Integrantes:
 * Ayllón Durán, Mauricio ( [@mauriayllon](https://github.com/mauriayllon) )
 * López Rojas, Jorge Ignacio ( [@GeorgeOfSystem](https://github.com/GeorgeOfSystem) )
 * Vejarano Torrez, Mauricio ( [@maveto](https://github.com/Maveto) )
