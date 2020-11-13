@@ -7,22 +7,22 @@
 > * López Rojas, Jorge Ignacio ( [@GeorgeOfSystem](https://github.com/GeorgeOfSystem) )
 > * Vejarano Torrez, Mauricio ( [@maveto](https://github.com/Maveto) )
 
-## Descripción del Proyecto
+## 1)Descripción del Proyecto
 * Introducción
 * Objetivo del Proyecto
 * Requerimientos Generales
 * Usuarios
-## Casos de Uso
+## 2) Casos de Uso
 * Introducción
 * Casos de Uso
-## Mockups
+## 3) Mockups
 * Introducción
 * Mockups
-## Arquitectura de Software
+## 4) Arquitectura de Software
 * Introducción
 * Arquitectura General
 * Arquitectura
-## Scrum
+## 5) Scrum
 
 
 
