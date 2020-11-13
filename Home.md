@@ -7,7 +7,7 @@
 > * López Rojas, Jorge Ignacio ( [@GeorgeOfSystem](https://github.com/GeorgeOfSystem) )
 > * Vejarano Torrez, Mauricio ( [@maveto](https://github.com/Maveto) )
 
-## 1)Descripción del Proyecto
+## 1) Descripción del Proyecto
 * Introducción
 * Objetivo del Proyecto
 * Requerimientos Generales
