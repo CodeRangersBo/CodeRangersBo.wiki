@@ -5,7 +5,7 @@
 > ###  Integrantes:
 > * Ayllón Durán, Mauricio ( [@mauriayllon](https://github.com/mauriayllon) )
 > * López Rojas, Jorge Ignacio ( [@GeorgeOfSystem](https://github.com/GeorgeOfSystem) )
-> * Vejarano Torrez, Mauricio ( [@maveto](https://github.com/Maveto) )
+> * Vejarano Torres, Mauricio ( [@maveto](https://github.com/Maveto) )
 
 ## 1) Descripción del Proyecto
 * Introducción
