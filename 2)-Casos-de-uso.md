@@ -1,4 +1,9 @@
 ## 2.1 Login
 ![](https://user-images.githubusercontent.com/48989232/99625281-46260800-2a06-11eb-9d1d-d06ef93dacf6.png)
-## 2.5 Ingreso al historial global
+## 2.2 Registro
+## 2.3 Envio propuestas
+## 2.4 Ingreso al historial individual
+## 2.5 Aprobación
+## 2.6 Ingreso al historial global
 ![](https://user-images.githubusercontent.com/48989232/99625005-a5374d00-2a05-11eb-91e4-6a027a951a97.png)
+## 2.7 Caso de Uso General
