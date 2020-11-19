@@ -1,5 +1,5 @@
 ## 1) Introducción
-
+Nuestro proyecto trata de una aplicación web que será diseñada para el ministerio de gobierno con el fin de poder crear un mecanismo o una herramienta para que las nuevas empresas puedan presentar sus planes de programas de salud mediante el llenado de formularios e informes y estas puedan ser enviadas a la base de datos para su posterior análisis. Las empresas buscarían la aprobación para poder reabrir sus sucursales, tiendas, y/o restaurantes. En el caso de ser reprobadas tendrán que volver a empezar el proceso desde 0.
 ## 2) Objetivo del Proyecto
 
 El objetivo del proyecto es desarrollar e implementar una plataforma web para la presentación, evaluación y aprobación de programas de salud en el trabajo de diferentes empresas.
