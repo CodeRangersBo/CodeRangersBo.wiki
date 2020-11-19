@@ -5,7 +5,7 @@
 ## 2.3 Envio propuestas
 ## 2.4 Ingreso al historial individual
 ## 2.5 Aprobación
-![](https://github.com/CodeRangersBo/CodeRangersBo/issues/12#issuecomment-730137248)
+![](https://user-images.githubusercontent.com/48989232/99625070-c5ffa280-2a05-11eb-85f1-6e093a115f37.png)
 ## 2.6 Ingreso al historial global
 ![](https://user-images.githubusercontent.com/48989232/99625005-a5374d00-2a05-11eb-91e4-6a027a951a97.png)
 ## 2.7 Caso de Uso General
