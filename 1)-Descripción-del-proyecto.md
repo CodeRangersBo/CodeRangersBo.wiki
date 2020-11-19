@@ -2,15 +2,19 @@
 
 ## 2) Objetivo del Proyecto
 
+El objetivo del proyecto es desarrollar e implementar una plataforma web para la presentación, evaluación y aprobación de programas de salud en el trabajo de diferentes empresas.
+
 ## 3) Requerimientos Generales
+
 ###        3.1 Back-end
 - JavaScript
 - Firebase
+- Angular
+
 ###        3.2 Front-end
 - CSS
 - Bootstrap
 - HTML
-- Angular
 
 ## 4) Usuarios
 
