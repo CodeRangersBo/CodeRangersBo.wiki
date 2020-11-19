@@ -11,8 +11,12 @@ Así mismo se implementó la numeración Fibonacci para la estimación de las ta
 | Hacer Mockups | 8 | Terminado |
 | Caso de Uso | 8 | Terminado |
 | Encontrar Un Proyecto | 5 | Terminado |
+| Realizar descripción del proyecto | 5 | Terminado |
 | Asignar Prioridad | 3 | Terminado |
 | Documentar Mockups | 3 | Terminado |
+| Documentar Arquitectura de software | 3 | Terminado |
+| Documentar Casos de Uso | 3 | Terminado |
 | Buscar Información | 2 | Terminado |
 | Documentar el Home del Proyecto | 2 | Terminado |
-| Definir tecnologías en cuanto al Frontend y Backend | 8 | Terminado |
+| Definir tecnologías en cuanto al Frontend y Backend | 2 | Terminado |
+
