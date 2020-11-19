@@ -8,11 +8,11 @@ La arquitectura general muestra las conecciones entre usuarios, el servidor y la
 ## Arquitectura del Backend
 La arquitectura back-end muestra cómo el sitio manejará los datos y páginas utilizando la base de datos y el servidor. También se muestra cómo es que un administrador puede aumentar datos a la BD o modificar las páginas existentes en el servidor
 ![Arquitectura Backend](https://user-images.githubusercontent.com/49005725/99623105-bf6f2c00-2a01-11eb-9065-9081cf371924.png)
-### tecnológias
+### tecnologías Utilizadas
 JavaScrip, Firebase, Angular Compiler
 
 ## Arquitectura del Frontend
 El diagrama de la arquitectura front-end muestra qué es lo que un usuario y un administrador visualizarán al interactuar con el sitio del proyecto (mockups detallan y precisan lo que el usuario encontrará).
-![Aquitectura Frontend](https://user-images.githubusercontent.com/49005725/99623113-c138ef80-2a01-11eb-8683-8ed6dcd18fc7.png)
-### tecnológias
+![Arquitectura Frontend](https://user-images.githubusercontent.com/49005725/99623113-c138ef80-2a01-11eb-8683-8ed6dcd18fc7.png)
+### tecnologías utilizadas
 CSS, Bootstrap, HTML, Angular
