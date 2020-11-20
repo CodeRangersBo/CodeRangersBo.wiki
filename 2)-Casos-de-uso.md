@@ -18,4 +18,3 @@ Los casos de uso son la descripción de las actividades que deberá realizar alg
 ## 2.6 Ingreso al historial global (Solo auditor)
 - Para tener información clara de como realizar las propuestas, se tiene que debe mostrar un informe de cuáles propuestas fueron rechazadas y cuáles aprobadas. Debe haber acceso a todas la propuestas mencionadas a través de un informe.
 ![aproaudi](https://user-images.githubusercontent.com/48989232/99756678-10dfef80-2ac4-11eb-8b3f-3fb88bec5e24.png)
-## 2.7 Caso de Uso General
