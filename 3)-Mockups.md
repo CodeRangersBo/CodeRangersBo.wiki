@@ -37,4 +37,5 @@ La herramienta que se utilizó para la creación de los mockups fue “Balsamiq 
 
 ![New Wireframe 11](https://user-images.githubusercontent.com/49001431/99769583-ec444180-2adc-11eb-9cd9-b9e1413f47ff.png)
 
+##Aprobación
 ![New Wireframe 8](https://user-images.githubusercontent.com/49001431/99769579-ebabab00-2adc-11eb-81ad-94e89c4c3b1c.png)
