@@ -16,3 +16,5 @@ La arquitectura back-end muestra cómo el sitio manejará los datos y páginas u
 ![Arquitectura Backend (1)](https://user-images.githubusercontent.com/49005725/99868209-d4c98f00-2b96-11eb-96af-dd35f85cc240.png)
 ### Tecnologías Utilizadas
 JavaScrip, Firebase, Angular Compiler
+## Diagrama de bases de datos
+<img width="532" alt="Screen Shot 2020-12-07 at 01 07 28" src="https://user-images.githubusercontent.com/48989232/101311841-adc2bc80-3828-11eb-9b7d-4523f1571210.png">
