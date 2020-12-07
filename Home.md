@@ -26,6 +26,7 @@
 * Sprint 1
 * Sprint 2
 * Sprint 3
-
+## 6) Diagramas de Secuencia
+## 7) Manejo de Servicios Rest
 
 
