@@ -20,3 +20,28 @@ Así mismo se implementó la numeración Fibonacci para la estimación de las ta
 | Documentar el Home del Proyecto | 2 | Terminado |
 | Definir tecnologías en cuanto al Frontend y Backend | 2 | Terminado |
 
+## Sprint 2
+### Tareas completadas
+| Titulo   |      Estimación      |  Estado |
+|----------|:-------------:|------:|
+| Implementación de la base de datos para el auditor | 8 | Terminado |
+| Implementación del login Estimación | 5 | Terminado |
+| Documentar la wiki con todos lo requerido para el segundo parcial | 5 | Terminado |
+| Implementación de la base de datos para la empresa | 5 | Terminado |
+| Buscar información sobre el swagger para proceder con la implementación | 5 | Terminado |
+| Rediseño del login y del registro | 3 | Terminado |
+| Diseño de toda la parte dirigida al auditor | 5 | Terminado |
+| Diseño de toda la parte dirigida a empresas | 5 | Terminado |
+| Modificar las reglas en la base de datos de firebase | 2 | Terminado |
+| Crear la base de datos en el proyecto de firebase | 2 | Terminado |
+| Diseñar el home para el auditor | 3 | Terminado |
+| Realizar la navegación por modulos para el auditor | 5 | Terminado |
+| Implementar la navegación por modulos para la empresa | 3 | Terminado |
+| Implementación del Login | 3 | Terminado |
+| Subir el proyecto de angular con las dependencias ya instaladas | 5 | Terminado |
+| Añadir un usuario Admin en la Wiki Estamación | 1 | Terminado |
+| Conectar el proyecto de Angular con el de firebase para obtener el Hosting | 2 | Terminado |
+| Crear un proyecto en firebase | 2 | Terminado |
+| Crear en un proyecto en Angular | 5 | Terminado |
+
+
