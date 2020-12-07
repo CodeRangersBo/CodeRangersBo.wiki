@@ -27,6 +27,9 @@
 * Sprint 2
 * Sprint 3
 ## 6) Diagramas de Secuencia
-## 7) Manejo de Servicios Rest
+* Diagrama de secuencia de Login
+* Diagrama de secuencia de envío de propuestas/planes (Empresa)
+* Diagrama de secuencia de respuesta auditor
+## 7) Manejo de REST
 
 
