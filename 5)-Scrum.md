@@ -47,5 +47,26 @@ Así mismo se implementó la numeración Fibonacci para la estimación de las ta
 | Diseño de toda la parte dirigida al auditor | 5 | Terminado |
 | Diseño de toda la parte dirigida a empresas | 5 | Terminado |
 | Diseñar el home para el auditor | 3 | Terminado |
-| Realizar la navegación por modulos para el auditor | 5 | Terminado |
-| Implementar la navegación por modulos para la empresa | 3 | Terminado |
+| Realizar la navegación por módulos para el auditor | 5 | Terminado |
+| Implementar la navegación por módulos para la empresa | 3 | Terminado |
+
+## Sprint 4
+### Tareas completadas
+| Titulo   |      Estimación      |  Estado |
+|----------|:-------------:|------:|
+| usuarios" en la base de datos en linea de firebase | 3 | Terminado |
+| Aumentar un tabla usuarios a la base de datos en firebase | 2 | Terminado |
+| Realizar el Crud de Usuarios, desde el admin | 8 | Incompleto |
+| Crear el usuario administrador, con todos los permisos| 5 | Incompleto |
+| Mejorar el HTML de toda la aplicación en general | 5 |  Incompleto |
+
+## Sprint 5
+### Tareas completadas
+| Titulo   |      Estimación      |  Estado |
+|----------|:-------------:|------:|
+| Realizar Integración continua y despliegue continua. | 5 | Terminado |
+| Realizar el C.R.U.D. de Usuarios, desde el administrador | 8 | Terminado |
+| Hacer el registro de la pagina | 5 | En espera |
+| Arreglar el C.R.U.D. de usuarios | 5 | En espera |
+| Crear el usuario administrador, con todos los permisos| 5 | En espera |
+| Mejorar el HTML de toda la aplicación en general | 5 |  opcional |
