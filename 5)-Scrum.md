@@ -66,7 +66,7 @@ Así mismo se implementó la numeración Fibonacci para la estimación de las ta
 |----------|:-------------:|------:|
 | Realizar Integración continua y despliegue continua. | 5 | Terminado |
 | Realizar el C.R.U.D. de Usuarios, desde el administrador | 8 | Terminado |
-| Hacer el registro de la pagina | 5 | En espera |
-| Arreglar el C.R.U.D. de usuarios | 5 | En espera |
-| Crear el usuario administrador, con todos los permisos| 5 | En espera |
+| Hacer el registro de la pagina | 5 | Terminado |
+| Arreglar el C.R.U.D. de usuarios | 5 | Terminado |
+| Crear el usuario administrador, con todos los permisos| 5 | Terminado |
 | Mejorar el HTML de toda la aplicación en general | 5 |  opcional |
