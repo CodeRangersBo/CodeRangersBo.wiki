@@ -69,4 +69,4 @@ Así mismo se implementó la numeración Fibonacci para la estimación de las ta
 | Hacer el registro de la pagina | 5 | Terminado |
 | Arreglar el C.R.U.D. de usuarios | 5 | Terminado |
 | Crear el usuario administrador, con todos los permisos| 5 | Terminado |
-| Mejorar el HTML de toda la aplicación en general | 5 |  opcional |
+| Mejorar el HTML de toda la aplicación en general | 5 |  Terminado |
